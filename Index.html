@@ -7,3 +7,65 @@
   <h1>Hello World! My first GitHub website</h1>
 </body>
 </html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Text to Video</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #74ebd5, #ACB6E5);
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 0 30px rgba(0,0,0,0.15);
+    }
+    textarea {
+      width: 100%;
+      height: 120px;
+      padding: 15px;
+      font-size: 16px;
+      border-radius: 10px;
+    }
+    button {
+      background: #007bff;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>🎬 Text to Video Generator</h2>
+    <p>Enter your script below and click generate!</p>
+    <textarea id="inputText" placeholder="e.g. A cat is dancing under the stars"></textarea>
+    <br>
+    <button onclick="generateVideo()">Generate Video</button>
+  </div>
+
+  <script>
+    function generateVideo() {
+      const text = document.getElementById("inputText").value.trim();
+      if (text === "") {
+        alert("Please enter a prompt!");
+        return;
+      }
+      alert("🎥 Video request sent for:\n\n" + text + "\n\n(This is a demo. API integration coming soon!)");
+    }
+  </script>
+</body>
+</html>
